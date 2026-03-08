@@ -1,0 +1,75 @@
+body {
+    color:darkgray;
+}
+html {
+    scroll-behavior: smooth;
+}
+.container-fluid {
+    margin-top: 50px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+.bg-1 {
+    background-color: aliceblue;
+    color:darkseagreen;
+}
+
+.bg-2 {
+    background-color:darkgreen;
+    color:white;
+}
+
+h3{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+p {
+    color: black;
+    font-size: 25px;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+img {
+    height:250px;
+}
+.navbar {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 20px;
+
+}
+.navbar-nav li a:hover {
+    color:azure;
+}
+
+.carousel-inner img{
+    width:100%;
+}
+.carousel .carousel-item{
+    height:1800px;
+}
+.carousel-item img{
+    position: absolute;
+    object-fit: cover;
+    min-height: 1800px;
+}
+#gallery-lightbox {
+    margin-top: 10px;
+
+}
+#gallery-lightbox img{
+    height: 400px;
+    object-fit: cover;
+    cursor: pointer;
+}
+#gallery-lightbox img:hover{
+    opacity: 0.9;
+    transition: 0.5s ease-out;
+}
+.gallery{
+    width: 100%;
+    box-shadow: gray 2px 2px 5px;
+}
+.imgDiv{
+    height: 400px;
+    overflow: hidden;
+}
